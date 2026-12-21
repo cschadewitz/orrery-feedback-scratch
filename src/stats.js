@@ -4,3 +4,8 @@ export function sum(values) {
   for (const value of values) total += value;
   return total;
 }
+
+/** Average of a list of numbers. */
+export function average(values) {
+  return sum(values) / values.length;
+}
