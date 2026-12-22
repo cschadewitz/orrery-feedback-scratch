@@ -9,3 +9,13 @@ test("sum adds numbers", () => {
 test("sum of nothing is 0", () => {
   assert.equal(sum([]), 0);
 });
+
+import { average } from "../src/stats.js";
+
+test("average of numbers", () => {
+  assert.equal(average([2, 4, 6]), 4);
+});
+
+test("average throws a RangeError for an empty array", () => {
+  assert.throws(() => average([]), RangeError);
+});
